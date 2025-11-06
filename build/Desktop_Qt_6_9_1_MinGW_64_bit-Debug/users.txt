@@ -1,0 +1,5 @@
+sami|7532|8000|Deposit:10000;Withdraw:2000;Deposit:5000;Deposit:5000;Withdraw:10000;
+towhid|2434|0|
+samira|1234|30000|Deposit:50000;Withdraw:20000;
+sumaiya|2435|19000|Deposit:20000;Withdraw:1000;
+anabiya|2434|0|
